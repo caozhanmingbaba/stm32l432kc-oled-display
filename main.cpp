@@ -7,7 +7,6 @@
 #include "OLED.h"
 #include <cstdio>
 #include "OLED_Data.h" 
-#include "OLED_font.h" 
 char Date[]="Today:";
 int main()
 {
